@@ -9,6 +9,8 @@ typedef struct {
   double sample_rate;
   double phase;     /* 0..1 */
   double phase_inc; /* cycles per sample */
+  int gate;         /* 1 = sounding & 0 = mute */
+  int note;         /* midi notes */
 } synth_t;
 
 void synth_init(synth_t *s, double sample_rate);
